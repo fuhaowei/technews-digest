@@ -1,0 +1,20 @@
+# Quality tech & ML blogs. Each day the bot sends the newest unseen posts plus a
+# couple of random ones from anywhere in these blogs' archives.
+# No LLM, no API key — pure RSS, sent through the @haozyclawdbot Telegram bot.
+
+new_count: 3        # how many newest posts to send each day
+random_count: 2     # how many random "from the archives" posts to add
+lookback_days: 3    # a post counts as "new" if published within this many days
+
+blogs:
+  - { name: "Lil'Log (Lilian Weng)",  site: "https://lilianweng.github.io/",         url: "https://lilianweng.github.io/index.xml" }
+  - { name: "Simon Willison",          site: "https://simonwillison.net/",            url: "https://simonwillison.net/atom/everything/" }
+  - { name: "Eugene Yan",              site: "https://eugeneyan.com/",                url: "https://eugeneyan.com/rss/" }
+  - { name: "Sebastian Ruder",         site: "https://www.ruder.io/",                 url: "https://www.ruder.io/rss/" }
+  - { name: "Sander Dieleman",         site: "https://benanne.github.io/",            url: "https://benanne.github.io/feed.xml" }
+  - { name: "Chip Huyen",              site: "https://huyenchip.com/",                url: "https://huyenchip.com/feed.xml" }
+  - { name: "Interconnects (Lambert)", site: "https://www.interconnects.ai/",         url: "https://www.interconnects.ai/feed" }
+  - { name: "Jay Alammar",             site: "https://newsletter.languagemodels.co/", url: "https://newsletter.languagemodels.co/feed" }
+  - { name: "Antirez",                 site: "https://antirez.com/",                  url: "https://antirez.com/rss" }
+  - { name: "Julia Evans",             site: "https://jvns.ca/",                      url: "https://jvns.ca/atom.xml" }
+  - { name: "Cloudflare Blog",         site: "https://blog.cloudflare.com/",          url: "https://blog.cloudflare.com/rss/" }
